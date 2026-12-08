@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://hasanmirza8252.github.io/al-folio/sitemap.xml
