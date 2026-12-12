@@ -1,25 +1,16 @@
 # Social media and academic profile links
-# Only add accounts that belong to you.
 
 # CV PDF
-# Add your final CV here when it is ready:
 # cv_pdf: /assets/pdf/Hasan_Raza_Mirza_CV.pdf
 
-# Email
-# Add your professional/academic email here:
- email: hasan.mirza8252@alumnos.udg.mx
+# Academic email
+email: hasan.mirza8252@alumnos.udg.mx
 
 # Google Scholar
-# Add your Google Scholar ID only if this is your actual profile:
- scholar_userid: CC_MAa4AAAAJ
+scholar_userid: CC_MAa4AAAAJ
 
 # ORCID
-# Add your ORCID when ready:
 orcid_id: 0009-0008-9309-4937
 
 # GitHub
-# Add your GitHub username:
 github_username: hasanmirza8252
-
-# RSS icon
-rss_icon: true
