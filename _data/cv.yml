@@ -116,7 +116,7 @@ cv:
         releaseDate: 2023
         url: https://doi.org/10.1002/zamm.202200623
 
-      - title: Nonlinear Oscillations of a Current-Carrying String in a Non-Uniform Magnetic Field: Equations of Motion and a Case Study
+            - title: "Nonlinear Oscillations of a Current-Carrying String in a Non-Uniform Magnetic Field: Equations of Motion and a Case Study"
         authors:
           - Evgeny Kurmyshev
           - Hasan Raza Mirza
