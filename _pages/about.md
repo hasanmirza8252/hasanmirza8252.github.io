@@ -1,29 +1,26 @@
 ---
 layout: about
-title: about
+title: About
 permalink: /
 subtitle: PhD Researcher in Applied Mathematics | Universidad de Guadalajara, Mexico
+
 profile:
   align: right
   image: Mirza_UDG.jpeg
-  image_circular: false # crops the image to make it circular
+  image_circular: false
   more_info: >
     <p>Universidad de Guadalajara</p>
     <p>Centro Universitario de los Lagos</p>
     <p>Lagos de Moreno, Jalisco, Mexico</p>
 
-selected_papers: true # includes a list of papers marked as "selected={true}"
-social: true # includes social icons at the bottom of the page
+selected_papers: true
+social: true
 
 announcements:
-  enabled: true # includes a list of news items
-  scrollable: true # adds a vertical scroll bar if there are more than 3 news items
-  limit: 5 # leave blank to include all the news in the `_news` folder
+  enabled: false
 
 latest_posts:
-  enabled: true
-  scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
-  limit: 3 # leave blank to include all the blog posts
+  enabled: false
 ---
 
 I am a PhD researcher in Applied Mathematics at the Universidad de Guadalajara, Mexico, working in nonlinear dynamics, mathematical modeling, and computational analysis.
