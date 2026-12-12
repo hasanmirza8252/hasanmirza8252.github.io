@@ -1,23 +1,18 @@
 cv:
-  name: Hasan Raza Mirza
-  label: PhD Researcher in Applied Mathematics
-  email: hasan.mirza8252@alumnos.udg.mx
-  location: Lagos de Moreno, Jalisco, Mexico
-  image: Mirza_UDG.jpeg
-  summary: PhD researcher in Applied Mathematics at Universidad de Guadalajara, Mexico, specializing in nonlinear dynamics, mathematical modeling, bifurcation analysis, stability analysis, Lyapunov exponents, numerical methods, and computational analysis of nonlinear dynamical systems.
+name: Hasan Raza Mirza
+headline: PhD Researcher in Applied Mathematics
+email: hasan.mirza8252@alumnos.udg.mx
+location: Lagos de Moreno, Jalisco, Mexico
+photo: ../assets/img/Mirza_UDG.jpeg
+summary: PhD researcher in Applied Mathematics at Universidad de Guadalajara, Mexico, specializing in nonlinear dynamics, mathematical modeling, bifurcation analysis, stability analysis, Lyapunov exponents, numerical methods, and computational analysis of nonlinear dynamical systems.
 
-  social_networks:
-    - network: GitHub
-      username: hasanmirza8252
-    - network: ORCID
-      username: 0009-0008-9309-4937
-    - network: Google Scholar
-      username: CC_MAa4AAAAJ
-
-  address:
-    city: Lagos de Moreno
-    region: Jalisco
-    countryCode: MX
+social_networks:
+- network: GitHub
+username: hasanmirza8252
+- network: ORCID
+username: 0009-0008-9309-4937
+- network: Google Scholar
+username: CC_MAa4AAAAJ
 
   sections:
 
@@ -145,7 +140,7 @@ cv:
         publisher: Mathematics
         releaseDate: 2026
         summary: "Collaborative research applying topological machine learning methods to phase-portrait classification of nonlinear dynamical systems."
-        
+
     Conferences:
       - name: CMMSE 2025
         location: Spain
