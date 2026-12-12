@@ -14,6 +14,11 @@ cv:
     - network: Google Scholar
       username: CC_MAa4AAAAJ
 
+  address:
+    city: Lagos de Moreno
+    region: Jalisco
+    countryCode: MX
+
   sections:
 
     Education:
@@ -25,16 +30,37 @@ cv:
         start_date: 2024
         end_date: 2026
         highlights:
-          - Doctoral research on the nonlinear dynamics of a current-carrying string in a non-uniform magnetic field.
-          - Mathematical modeling and computational analysis of a driven Mathieu-Duffing oscillator.
+          - "Thesis: Thermally Influenced Nonlinear Dynamics of a Current-Carrying String in a Non-Uniform Magnetic Field: Mathematical Modeling, Bifurcation, and Stability Analysis."
+          - Research on nonlinear dynamics and mathematical modeling of a current-carrying string subjected to a non-uniform magnetic field.
+          - Development and analysis of a driven Mathieu-Duffing oscillator.
           - Bifurcation, time-series, phase-portrait, Lyapunov-exponent, stability, and FFT-based frequency-domain analysis.
+          - Investigation of autonomous and non-autonomous formulations and current-dependent thermal effects.
 
       - institution: COMSATS University Islamabad
         location: Islamabad, Pakistan
         area: Mathematics
-        studyType: MSc
+        studyType: MS Mathematics
+        start_date: 2018
+        end_date: 2020
+        score: 3.13/4.00
         highlights:
-          - Advanced study in mathematical analysis and computational methods.
+          - "Thesis: Non-Similar Solution of Maxwell Nanofluid Flow over Convectively Heated Exponentially Stretching Sheet."
+
+      - institution: Riphah International University Islamabad
+        location: Islamabad, Pakistan
+        area: Mathematics
+        studyType: M.Sc Mathematics
+        start_date: 2016
+        end_date: 2018
+        score: 3.61/4.00
+
+      - institution: University of AJK Muzaffarabad
+        location: Muzaffarabad, Pakistan
+        area: Physics and Mathematics
+        studyType: B.Sc
+        start_date: 2013
+        end_date: 2015
+        score: 453/900
 
     Experience:
       - company: Universidad de Guadalajara
@@ -44,32 +70,53 @@ cv:
         end_date: 2026
         summary: Doctoral research in nonlinear dynamics, mathematical modeling, and computational analysis of nonlinear dynamical systems.
         highlights:
-          - Developed mathematical models for a current-carrying string subjected to a non-uniform magnetic field.
-          - Investigated the resulting driven Mathieu-Duffing oscillator using numerical and dynamical-systems methods.
-          - Studied bifurcations, time series, phase portraits, Lyapunov exponents, stability, and frequency-domain characteristics.
-          - Developed autonomous and non-autonomous formulations for numerical dynamical analysis.
+          - Mathematical modeling of a current-carrying string subjected to a non-uniform magnetic field.
+          - Development and analysis of a driven Mathieu-Duffing oscillator.
+          - Numerical investigation using bifurcation diagrams, time series, phase portraits, Lyapunov exponents, and FFT-based analysis.
+          - Study of autonomous and non-autonomous formulations of the driven Mathieu-Duffing oscillator.
+          - Investigation of current-dependent thermal effects through the relation ΔT₀ = pA².
 
       - company: Universidad de Guadalajara
-        position: Teaching Assistant / Instructor
+        position: Mathematics Instructor
         location: Lagos de Moreno, Jalisco, Mexico
         start_date: 2026
         end_date: 2026
-        summary: Teaching experience during the 2026A academic semester.
+        summary: Teaching Numerical Methods to undergraduate students during the 2026A academic semester.
         highlights:
-          - Taught Numerical Methods to undergraduate students.
-          - Supported students in numerical and computational approaches to mathematical problems.
+          - Numerical Methods
+          - Undergraduate mathematics instruction
+          - Numerical and computational problem solving
+
+      - company: Kohsar University Murree
+        position: Visiting Lecturer in Mathematics
+        location: Murree, Pakistan
+        start_date: 2022
+        end_date: present
+        highlights:
+          - Complex Analysis
+          - Calculus I
+          - Mathematics I
+
+      - company: Abasyn University Islamabad
+        position: Visiting Lecturer in Mathematics
+        location: Islamabad, Pakistan
+        start_date: 2021
+        end_date: 2022
+        highlights:
+          - Linear Algebra
+          - Calculus I
 
     Publications:
-      - title: Nonsimilar forced convection analysis of maxwell nanofluid flow over an exponentially stretching sheet with convective boundary conditions
+      - title: Nonsimilar Forced Convection Analysis of Maxwell Nanofluid Flow over an Exponentially Stretching Sheet with Convective Boundary Conditions
         authors:
           - Raheela Razzaq
           - Umer Farooq
           - Hasan Raza Mirza
         publisher: ZAMM - Journal of Applied Mathematics and Mechanics
         releaseDate: 2023
-        summary: Research article on forced convection analysis of Maxwell nanofluid flow over an exponentially stretching sheet with convective boundary conditions.
+        url: https://doi.org/10.1002/zamm.202200623
 
-      - title: Nonlinear oscillations of a current-carrying string in a non-uniform magnetic field: Equations of motion and a case study
+      - title: Nonlinear Oscillations of a Current-Carrying String in a Non-Uniform Magnetic Field: Equations of Motion and a Case Study
         authors:
           - Evgeny Kurmyshev
           - Hasan Raza Mirza
@@ -77,7 +124,7 @@ cv:
         releaseDate: 2024
         summary: Book chapter presenting the equations of motion and a case study for nonlinear oscillations of a current-carrying string in a non-uniform magnetic field.
 
-      - title: Dynamics of a Current-Carrying String in a Magnetic Field: Bifurcations, Time Series and Phase Portrait Analysis of the Mathieu-Duffing Driven Oscillator
+      - title: "Dynamics of a Current-Carrying String in a Magnetic Field: Bifurcations, Time Series and Phase Portrait Analysis of the Mathieu-Duffing Driven Oscillator"
         authors:
           - Evgeny Kurmyshev
           - Hasan Raza Mirza
@@ -104,26 +151,40 @@ cv:
         location: Spain
         date: 2025
         highlights:
-          - Presented research on the dynamics of a current-carrying string in a magnetic field.
-          - Analysis included bifurcations, time series, and phase portraits of the driven Mathieu-Duffing oscillator.
+          - "Presented: Oscillations of a Current-Carrying String in a Magnetic Field: Bifurcation, Time Series, and Phase Portrait Analysis of the Driven Mathieu-Duffing Oscillator."
 
       - name: EDIESCA 2024
         location: Aguascalientes, Mexico
         date: 2024
         highlights:
-          - Presented research related to nonlinear dynamics and mathematical modeling.
+          - Presented research on nonlinear dynamics and mathematical modeling.
 
       - name: EDIESCA 2025
         location: Morelia, Michoacán, Mexico
         date: 2025
         highlights:
-          - Presented research in nonlinear dynamics and computational analysis.
+          - Presented a research poster on nonlinear dynamical systems.
 
       - name: EDIESCA 2026
         location: Puebla, Mexico
         date: 2026
         highlights:
-          - Presented research on nonlinear dynamical systems and the driven Mathieu-Duffing oscillator.
+          - Presented research on nonlinear dynamics and the driven Mathieu-Duffing oscillator.
+
+    Awards:
+      - title: CONACYT Doctoral Scholarship
+        date: 2024
+        awarder: Consejo Nacional de Ciencia y Tecnología
+        summary: Doctoral scholarship supporting PhD studies in Mexico.
+
+    Certificates:
+      - name: MATLAB for Math and Data Science
+        date: 2022
+        issuer: COMSATS University Islamabad
+
+      - name: Emerging Topics in Mathematics for Beginners
+        date: 2022
+        issuer: Air University, Islamabad
 
     Skills:
       - name: Nonlinear Dynamics
@@ -139,18 +200,38 @@ cv:
       - name: Computational Mathematics
         level: Advanced
         icon: fa-solid fa-laptop-code
-        keywords: "MATLAB, Numerical Simulation, Time-Series Analysis, Phase Portraits, FFT Analysis"
+        keywords: "MATLAB, Python, Numerical Simulation, Time-Series Analysis, Phase Portraits, FFT Analysis"
+
+      - name: Scientific Computing
+        level: Advanced
+        icon: fa-solid fa-calculator
+        keywords: "Numerical Methods, ODEs, PDEs, Numerical Integration, Computational Analysis"
 
     Languages:
       - name: English
-        summary: Fluent
+        summary: C1-C2 / Proficient
+
+      - name: Spanish
+        summary: A1-A2 / Basic
+
+      - name: Urdu
+        summary: Native
+
+      - name: Punjabi
+        summary: Native
 
     Interests:
-      - name: Research Interests
-        icon: fa-solid fa-flask
-        keywords: "Nonlinear Dynamics, Mathematical Modeling, Bifurcation Analysis, Stability Analysis, Lyapunov Exponents, Numerical Methods, Computational Mathematics, Nonlinear Oscillations"
+      - name: Nonlinear Dynamics
+        icon: fa-solid fa-wave-square
+        keywords: "Nonlinear Oscillations, Dynamical Systems, Bifurcation Analysis, Stability Analysis"
 
-    Certificates: []
+      - name: Mathematical Modeling
+        icon: fa-solid fa-square-root-variable
+        keywords: "Mathematical Modeling, Nonlinear Differential Equations, Physical Systems"
+
+      - name: Computational Mathematics
+        icon: fa-solid fa-laptop-code
+        keywords: "Numerical Methods, MATLAB, Python, Scientific Computing, FFT Analysis"
 
     Projects: []
 
