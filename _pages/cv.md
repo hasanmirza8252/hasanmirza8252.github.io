@@ -4,9 +4,11 @@ permalink: /cv/
 title: CV
 nav: true
 nav_order: 5
-cv_pdf: /assets/pdf/example_pdf.pdf # you can also use external links here
-cv_format: rendercv # options: rendercv, jsonresume
-description: This is a description of the page. You can modify it in '_pages/cv.md'. You can also change or remove the top pdf download button.
+description: Curriculum Vitae of Hasan Raza Mirza, PhD Researcher in Applied Mathematics at Universidad de Guadalajara, Mexico.
 toc:
   sidebar: left
 ---
+
+My curriculum vitae presents my academic background, research experience, publications, conference participation, teaching experience, and other academic activities.
+
+For a complete overview of my academic and research profile, please refer to the CV sections below.
