@@ -106,8 +106,8 @@ cv:
           - Linear Algebra
           - Calculus I
 
-    Publications:
-      - title: Nonsimilar Forced Convection Analysis of Maxwell Nanofluid Flow over an Exponentially Stretching Sheet with Convective Boundary Conditions
+        Publications:
+      - title: "Nonsimilar Forced Convection Analysis of Maxwell Nanofluid Flow over an Exponentially Stretching Sheet with Convective Boundary Conditions"
         authors:
           - Raheela Razzaq
           - Umer Farooq
@@ -116,13 +116,13 @@ cv:
         releaseDate: 2023
         url: https://doi.org/10.1002/zamm.202200623
 
-            - title: "Nonlinear Oscillations of a Current-Carrying String in a Non-Uniform Magnetic Field: Equations of Motion and a Case Study"
+      - title: "Nonlinear Oscillations of a Current-Carrying String in a Non-Uniform Magnetic Field: Equations of Motion and a Case Study"
         authors:
           - Evgeny Kurmyshev
           - Hasan Raza Mirza
         publisher: Study of Complex Systems and their Applications Conference
         releaseDate: 2024
-        summary: Book chapter presenting the equations of motion and a case study for nonlinear oscillations of a current-carrying string in a non-uniform magnetic field.
+        summary: "Book chapter presenting the equations of motion and a case study for nonlinear oscillations of a current-carrying string in a non-uniform magnetic field."
 
       - title: "Dynamics of a Current-Carrying String in a Magnetic Field: Bifurcations, Time Series and Phase Portrait Analysis of the Mathieu-Duffing Driven Oscillator"
         authors:
@@ -130,9 +130,9 @@ cv:
           - Hasan Raza Mirza
         publisher: Mathematical Methods in the Applied Sciences
         releaseDate: 2026
-        summary: Analysis of bifurcations, time series, and phase portraits of the driven Mathieu-Duffing oscillator arising from a current-carrying string model.
+        summary: "Analysis of bifurcations, time series, and phase portraits of the driven Mathieu-Duffing oscillator arising from a current-carrying string model."
 
-      - title: Topological Machine Learning Framework for Phase Portrait Classification of Nonlinear Dynamical Systems
+      - title: "Topological Machine Learning Framework for Phase Portrait Classification of Nonlinear Dynamical Systems"
         authors:
           - Syeda Irfa Fatima
           - Waqar Hussain Shah
@@ -144,8 +144,8 @@ cv:
           - Guillermo Huerta-Cuellar
         publisher: Mathematics
         releaseDate: 2026
-        summary: Collaborative research applying topological machine learning methods to phase-portrait classification of nonlinear dynamical systems.
-
+        summary: "Collaborative research applying topological machine learning methods to phase-portrait classification of nonlinear dynamical systems."
+        
     Conferences:
       - name: CMMSE 2025
         location: Spain
