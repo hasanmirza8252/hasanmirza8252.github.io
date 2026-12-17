@@ -101,7 +101,7 @@ username: CC_MAa4AAAAJ
           - Linear Algebra
           - Calculus I
 
-                Publications:
+                    Publications:
       - title: "Nonsimilar Forced Convection Analysis of Maxwell Nanofluid Flow over an Exponentially Stretching Sheet with Convective Boundary Conditions"
         authors:
           - Raheela Razzaq
@@ -140,7 +140,7 @@ username: CC_MAa4AAAAJ
         publisher: Mathematics
         releaseDate: 2026
         summary: "Collaborative research applying topological machine learning methods to phase-portrait classification of nonlinear dynamical systems."
-        
+         
     Conferences:
       - name: CMMSE 2025
         location: Spain
