@@ -1,21 +1,20 @@
 cv:
-name: Hasan Raza Mirza
-headline: PhD Researcher in Applied Mathematics
-email: hasan.mirza8252@alumnos.udg.mx
-location: Lagos de Moreno, Jalisco, Mexico
-photo: ../assets/img/Mirza_UDG.jpeg
-summary: PhD researcher in Applied Mathematics at Universidad de Guadalajara, Mexico, specializing in nonlinear dynamics, mathematical modeling, bifurcation analysis, stability analysis, Lyapunov exponents, numerical methods, and computational analysis of nonlinear dynamical systems.
+  name: Hasan Raza Mirza
+  headline: PhD Researcher in Applied Mathematics
+  email: hasan.mirza8252@alumnos.udg.mx
+  location: Lagos de Moreno, Jalisco, Mexico
+  photo: ../assets/img/Mirza_UDG.jpeg
+  summary: PhD researcher in Applied Mathematics at Universidad de Guadalajara, Mexico, specializing in nonlinear dynamics, mathematical modeling, bifurcation analysis, stability analysis, Lyapunov exponents, numerical methods, and computational analysis of nonlinear dynamical systems.
 
-social_networks:
-- network: GitHub
-username: hasanmirza8252
-- network: ORCID
-username: 0009-0008-9309-4937
-- network: Google Scholar
-username: CC_MAa4AAAAJ
+  social_networks:
+    - network: GitHub
+      username: hasanmirza8252
+    - network: ORCID
+      username: 0009-0008-9309-4937
+    - network: Google Scholar
+      username: CC_MAa4AAAAJ
 
   sections:
-
     Education:
       - institution: Universidad de Guadalajara
         location: Lagos de Moreno, Jalisco, Mexico
@@ -97,7 +96,7 @@ username: CC_MAa4AAAAJ
         location: Islamabad, Pakistan
         start_date: 2021
         end_date: 2022
-         highlights:
+        highlights:
           - Linear Algebra
           - Calculus I
 
