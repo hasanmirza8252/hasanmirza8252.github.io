@@ -13,7 +13,7 @@ profile:
     <p>Centro Universitario de los Lagos</p>
     <p>Lagos de Moreno, Jalisco, Mexico</p>
 
-selected_papers: true
+selected_papers: false
 social: true
 
 announcements:
