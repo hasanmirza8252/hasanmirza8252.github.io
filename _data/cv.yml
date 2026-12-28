@@ -50,56 +50,43 @@ cv:
 
       - institution: University of AJK Muzaffarabad
         location: Muzaffarabad, Pakistan
-        area: Physics and Mathematics
-        studyType: B.Sc
+        area: Mathematics and Physics
+i        studyType: B.Sc
         start_date: 2013
         end_date: 2015
         score: 453/900
 
     Experience:
-      - company: Universidad de Guadalajara
-        position: PhD Researcher in Applied Mathematics
-        location: Lagos de Moreno, Jalisco, Mexico
-        start_date: 2024
-        end_date: 2026
-        summary: Doctoral research in nonlinear dynamics, mathematical modeling, and computational analysis of nonlinear dynamical systems.
-        highlights:
-          - Mathematical modeling of a current-carrying string subjected to a non-uniform magnetic field.
-          - Development and analysis of a driven Mathieu-Duffing oscillator.
-          - Numerical investigation using bifurcation diagrams, time series, phase portraits, Lyapunov exponents, and FFT-based analysis.
-          - Study of autonomous and non-autonomous formulations of the driven Mathieu-Duffing oscillator.
-          - Investigation of current-dependent thermal effects through the relation ΔT₀ = pA².
-
-      - company: Universidad de Guadalajara
-        position: Mathematics Instructor
-        location: Lagos de Moreno, Jalisco, Mexico
-        start_date: 2026
-        end_date: 2026
-        summary: Teaching Numerical Methods to undergraduate students during the 2026A academic semester.
-        highlights:
-          - Numerical Methods
-          - Undergraduate mathematics instruction
-          - Numerical and computational problem solving
-
       - company: Kohsar University Murree
-        position: Visiting Lecturer in Mathematics
+        position: Visiting Lecturer of Mathematics
         location: Murree, Pakistan
         start_date: 2022
-        end_date: present
+        end_date: 2023
         highlights:
           - Complex Analysis
-          - Calculus I
+          - Calculus III
           - Mathematics I
+          - Discrete Mathematics
 
-      - company: Abasyn University Islamabad
-        position: Visiting Lecturer in Mathematics
+      - company: The Educators school system
+        position: Lecturer of Mathematics
         location: Islamabad, Pakistan
-        start_date: 2021
+        start_date: 2020
         end_date: 2022
-        highlights:
-          - Linear Algebra
-          - Calculus I
+    
+      - company: Allied school system
+        position: Mathmeatics Teacher
+        location: Shakreela, Gujrat, Pakistan
+        start_date: 2014
+        end_date: 2015
 
+      - company: Fiver, Courhero, and other Online Freelacing Platforms
+        position: Mathmeatics Tutor
+        location: Online
+        start_date: 2018
+        end_date: 2024
+        highlights:
+          - Tutoring students in Calculus, Differential Equations, Linear Algebra, Discrete Mathematics, Fourier Analysis and other mathematics subjects.       
     Publications:
       - title: "Nonsimilar Forced Convection Analysis of Maxwell Nanofluid Flow over an Exponentially Stretching Sheet with Convective Boundary Conditions"
         authors:
@@ -116,7 +103,7 @@ cv:
           - Hasan Raza Mirza
         publisher: Study of Complex Systems and their Applications Conference
         releaseDate: 2024
-        summary: "Book chapter presenting the equations of motion and a case study for nonlinear oscillations of a current-carrying string in a non-uniform magnetic field."
+        summary: "This Conference Paper presents the equations of motion and a case study for nonlinear oscillations of a current-carrying string in a non-uniform magnetic field."
 
       - title: "Dynamics of a Current-Carrying String in a Magnetic Field: Bifurcations, Time Series and Phase Portrait Analysis of the Mathieu-Duffing Driven Oscillator"
         authors:
@@ -141,29 +128,36 @@ cv:
         summary: "Collaborative research applying topological machine learning methods to phase-portrait classification of nonlinear dynamical systems."
 
     Conferences:
-      - name: CMMSE 2025
-        location: Spain
-        date: 2025
-        highlights:
-          - "Presented: Oscillations of a Current-Carrying String in a Magnetic Field: Bifurcation, Time Series, and Phase Portrait Analysis of the Driven Mathieu-Duffing Oscillator."
-
       - name: EDIESCA 2024
         location: Aguascalientes, Mexico
-        date: 2024
+        date: September,2024
         highlights:
-          - Presented research on nonlinear dynamics and mathematical modeling.
+          - Poster Presentation: A nonlinear mechanism of coupling between vibration modes of a string carrying an alternating electric current in a non-uniform magnetic field .
+
+      - name: CMMSE 2025
+        location: Spain
+        date: July, 2025
+        highlights:
+          - "Presented: Dynamics of a Current-Carrying String in a Magnetic Field: Bifurcation, Time Series, and Phase Portrait Analysis of the Driven Mathieu-Duffing Oscillator."
+
+      - name: Lyapunov Seminario 2025
+        location: Universidad de Guadalajara, Mexico
+        date: September, 2025
+        highlights:
+          - Presented: Oscillation of current-carrying string in a magnetic field, detailed numerical analysis of the driven Mathieu-Duffing oscillator.
+
 
       - name: EDIESCA 2025
         location: Morelia, Michoacán, Mexico
         date: 2025
         highlights:
-          - Presented a research poster on nonlinear dynamical systems.
+          -Poster Presentation: Global view of the dynamics of the Mathieu-Duffing driven oscillator through the analysis of bifrucations.
 
       - name: EDIESCA 2026
         location: Puebla, Mexico
         date: 2026
         highlights:
-          - Presented research on nonlinear dynamics and the driven Mathieu-Duffing oscillator.
+          - Presented: Autonomous reformulation of a driven Mathieu-Duffing oscillator: bifrucation and Lyapunov exponent analyses.
 
     Awards:
       - title: CONACYT Doctoral Scholarship
