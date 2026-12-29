@@ -4,6 +4,7 @@ cv:
   email: hasan.mirza8252@alumnos.udg.mx
   location: Lagos de Moreno, Jalisco, Mexico
   photo: ../assets/img/Mirza_UDG.jpeg
+
   summary: PhD researcher in Applied Mathematics at Universidad de Guadalajara, Mexico, specializing in nonlinear dynamics, mathematical modeling, bifurcation analysis, stability analysis, Lyapunov exponents, numerical methods, and computational analysis of nonlinear dynamical systems.
 
   social_networks:
@@ -15,6 +16,7 @@ cv:
       username: CC_MAa4AAAAJ
 
   sections:
+
     Education:
       - institution: Universidad de Guadalajara
         location: Lagos de Moreno, Jalisco, Mexico
@@ -51,7 +53,7 @@ cv:
       - institution: University of AJK Muzaffarabad
         location: Muzaffarabad, Pakistan
         area: Mathematics and Physics
-i        studyType: B.Sc
+        studyType: B.Sc
         start_date: 2013
         end_date: 2015
         score: 453/900
@@ -63,30 +65,31 @@ i        studyType: B.Sc
         start_date: 2022
         end_date: 2023
         highlights:
-          - Complex Analysis
-          - Calculus III
-          - Mathematics I
-          - Discrete Mathematics
+          - Teaching Complex Analysis.
+          - Teaching Calculus III.
+          - Teaching Mathematics I.
+          - Teaching Discrete Mathematics.
 
-      - company: The Educators school system
+      - company: The Educators School System
         position: Lecturer of Mathematics
         location: Islamabad, Pakistan
         start_date: 2020
         end_date: 2022
-    
-      - company: Allied school system
-        position: Mathmeatics Teacher
+
+      - company: Allied School System
+        position: Mathematics Teacher
         location: Shakreela, Gujrat, Pakistan
         start_date: 2014
         end_date: 2015
 
-      - company: Fiver, Courhero, and other Online Freelacing Platforms
-        position: Mathmeatics Tutor
+      - company: Fiverr, Coursera, and Other Online Freelancing Platforms
+        position: Mathematics Tutor
         location: Online
         start_date: 2018
         end_date: 2024
         highlights:
-          - Tutoring students in Calculus, Differential Equations, Linear Algebra, Discrete Mathematics, Fourier Analysis and other mathematics subjects.       
+          - Tutoring students in Calculus, Differential Equations, Linear Algebra, Discrete Mathematics, Fourier Analysis, and other mathematics subjects.
+
     Publications:
       - title: "Nonsimilar Forced Convection Analysis of Maxwell Nanofluid Flow over an Exponentially Stretching Sheet with Convective Boundary Conditions"
         authors:
@@ -101,9 +104,9 @@ i        studyType: B.Sc
         authors:
           - Evgeny Kurmyshev
           - Hasan Raza Mirza
-        publisher: Study of Complex Systems and their Applications Conference
-        releaseDate: 2024
-        summary: "This Conference Paper presents the equations of motion and a case study for nonlinear oscillations of a current-carrying string in a non-uniform magnetic field."
+        publisher: Springer
+        releaseDate: 2025
+        summary: "Book chapter presenting the equations of motion and a case study of nonlinear oscillations of a current-carrying string in a non-uniform magnetic field."
 
       - title: "Dynamics of a Current-Carrying String in a Magnetic Field: Bifurcations, Time Series and Phase Portrait Analysis of the Mathieu-Duffing Driven Oscillator"
         authors:
@@ -130,39 +133,50 @@ i        studyType: B.Sc
     Conferences:
       - name: EDIESCA 2024
         location: Aguascalientes, Mexico
-        date: September,2024
+        date: September 2024
         highlights:
-          - Poster Presentation: A nonlinear mechanism of coupling between vibration modes of a string carrying an alternating electric current in a non-uniform magnetic field .
+          - "Poster Presentation: A nonlinear mechanism of coupling between vibration modes of a string carrying an alternating electric current in a non-uniform magnetic field."
 
       - name: CMMSE 2025
-        location: Spain
-        date: July, 2025
+        location: Rota, Cádiz, Spain
+        date: July 2025
         highlights:
           - "Presented: Dynamics of a Current-Carrying String in a Magnetic Field: Bifurcation, Time Series, and Phase Portrait Analysis of the Driven Mathieu-Duffing Oscillator."
 
-      - name: Lyapunov Seminario 2025
+      - name: Lyapunov Seminar 2025
         location: Universidad de Guadalajara, Mexico
-        date: September, 2025
+        date: September 2025
         highlights:
-          - Presented: Oscillation of current-carrying string in a magnetic field, detailed numerical analysis of the driven Mathieu-Duffing oscillator.
-
+          - "Presented: Oscillation of a Current-Carrying String in a Magnetic Field: Detailed Numerical Analysis of the Driven Mathieu-Duffing Oscillator."
 
       - name: EDIESCA 2025
         location: Morelia, Michoacán, Mexico
-        date: 2025
+        date: September 2025
         highlights:
-          -Poster Presentation: Global view of the dynamics of the Mathieu-Duffing driven oscillator through the analysis of bifrucations.
+          - "Poster Presentation: Global View of the Dynamics of the Mathieu-Duffing Driven Oscillator through the Analysis of Bifurcations."
+
+      - name: Lyapunov Seminar 2026
+        location: Universidad de Guadalajara, Mexico
+        date: June 2026
+        highlights:
+          - "Poster Presentation: Stability Analysis of a Driven Mathieu-Duffing Oscillator via Lyapunov Exponent Spectra of Autonomous Forms of the Equation."
+
+      - name: NMDSC 2026
+        location: Universidad Tecnológica de Tijuana, Mexico
+        date: August 2026
+        highlights:
+          - "Presented: Autonomous Reformulation and Stability Analysis of a Mathieu-Duffing Oscillator."
 
       - name: EDIESCA 2026
         location: Puebla, Mexico
-        date: 2026
+        date: October 2026
         highlights:
-          - Presented: Autonomous reformulation of a driven Mathieu-Duffing oscillator: bifrucation and Lyapunov exponent analyses.
+          - "Presented: Autonomous Reformulation of a Driven Mathieu-Duffing Oscillator: Bifurcation and Lyapunov Exponent Analyses."
 
     Awards:
-      - title: CONACYT Doctoral Scholarship
+      - title: CONAHCYT Doctoral Scholarship
         date: 2024
-        awarder: Consejo Nacional de Ciencia y Tecnología
+        awarder: Consejo Nacional de Humanidades, Ciencias y Tecnologías
         summary: Doctoral scholarship supporting PhD studies in Mexico.
 
     Certificates:
