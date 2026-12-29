@@ -130,42 +130,34 @@ cv:
         releaseDate: 2026
         summary: "Collaborative research applying topological machine learning methods to phase-portrait classification of nonlinear dynamical systems."
 
-    Conferences:
-      - title: EDIESCA 2024
-        date: September 2024
-        location: Aguascalientes, Mexico
-        summary: "Poster Presentation: A nonlinear mechanism of coupling between vibration modes of a string carrying an alternating electric current in a non-uniform magnetic field."
+        Conferences:
+      - name: "EDIESCA 2024"
+        date: "September 2024"
+        location: "Aguascalientes, Mexico"
 
-      - title: CMMSE 2025
-        date: July 2025
-        location: Rota, Cádiz, Spain
-        summary: "Presented: Dynamics of a Current-Carrying String in a Magnetic Field: Bifurcation, Time Series, and Phase Portrait Analysis of the Driven Mathieu-Duffing Oscillator."
+      - name: "CMMSE 2025"
+        date: "July 2025"
+        location: "Rota, Cádiz, Spain"
 
-      - title: Lyapunov Seminar 2025
-        date: September 2025
-        location: Universidad de Guadalajara, Mexico
-        summary: "Presented: Oscillation of a Current-Carrying String in a Magnetic Field: Detailed Numerical Analysis of the Driven Mathieu-Duffing Oscillator."
+      - name: "Lyapunov Seminar 2025"
+        date: "September 2025"
+        location: "Universidad de Guadalajara, Mexico"
 
-      - title: EDIESCA 2025
-        date: September 2025
-        location: Morelia, Michoacán, Mexico
-        summary: "Poster Presentation: Global View of the Dynamics of the Mathieu-Duffing Driven Oscillator through the Analysis of Bifurcations."
+      - name: "EDIESCA 2025"
+        date: "September 2025"
+        location: "Morelia, Michoacán, Mexico"
 
-      - title: Lyapunov Seminar 2026
-        date: June 2026
-        location: Universidad de Guadalajara, Mexico
-        summary: "Poster Presentation: Stability Analysis of a Driven Mathieu-Duffing Oscillator via Lyapunov Exponent Spectra of Autonomous Forms of the Equation."
+      - name: "Lyapunov Seminar 2026"
+        date: "June 2026"
+        location: "Universidad de Guadalajara, Mexico"
 
-      - title: NMDSC 2026
-        date: August 2026
-        location: Universidad Tecnológica de Tijuana, Mexico
-        summary: "Presented: Autonomous Reformulation and Stability Analysis of a Mathieu-Duffing Oscillator."
+      - name: "NMDSC 2026"
+        date: "August 2026"
+        location: "Universidad Tecnológica de Tijuana, Mexico"
 
-      - title: EDIESCA 2026
-        date: October 2026
-        location: Puebla, Mexico
-        summary: "Presented: Autonomous Reformulation of a Driven Mathieu-Duffing Oscillator: Bifurcation and Lyapunov Exponent Analyses."
-
+      - name: "EDIESCA 2026"
+        date: "October 2026"
+        location: "Puebla, Mexico"
     Awards:
       - title: CONAHCYT Doctoral Scholarship
         date: 2024
