@@ -4,11 +4,7 @@ cv:
   email: hasan.mirza8252@alumnos.udg.mx
   location: Lagos de Moreno, Jalisco, Mexico
 
-  summary: >
-    PhD researcher in Applied Mathematics at Universidad de Guadalajara,
-    Mexico, specializing in nonlinear dynamics, mathematical modeling,
-    bifurcation analysis, stability analysis, Lyapunov exponents,
-    numerical methods, and computational analysis of nonlinear dynamical systems.
+  summary: PhD researcher in Applied Mathematics at Universidad de Guadalajara, Mexico, specializing in nonlinear dynamics, mathematical modeling, bifurcation analysis, stability analysis, Lyapunov exponents, numerical methods, and computational analysis of nonlinear dynamical systems.
 
   social_networks:
     - network: GitHub
@@ -23,6 +19,7 @@ cv:
     Education:
       - institution: Universidad de Guadalajara
         location: Lagos de Moreno, Jalisco, Mexico
+        url: https://www.udg.mx/
         area: Applied Mathematics
         studyType: PhD
         start_date: 2024
@@ -61,18 +58,6 @@ cv:
         score: 453/900
 
     Experience:
-      - company: Universidad de Guadalajara
-        position: PhD Researcher in Applied Mathematics
-        location: Lagos de Moreno, Jalisco, Mexico
-        start_date: 2024
-        end_date: 2026
-        highlights:
-          - Mathematical modeling and computational analysis of nonlinear dynamical systems.
-          - Bifurcation and stability analysis of driven Mathieu-Duffing oscillators.
-          - Lyapunov exponent analysis of autonomous and non-autonomous formulations.
-          - Time-series, phase-portrait, FFT, and frequency-domain analysis.
-          - Numerical simulation and investigation of current-dependent thermal effects.
-
       - company: Kohsar University Murree
         position: Visiting Lecturer of Mathematics
         location: Murree, Pakistan
@@ -146,37 +131,37 @@ cv:
         summary: "Collaborative research applying topological machine learning methods to phase-portrait classification of nonlinear dynamical systems."
 
     Conferences:
-      - title: EDIESCA 2024
+      - name: EDIESCA 2024
         date: September 2024
         location: Aguascalientes, Mexico
         summary: "Poster Presentation: A nonlinear mechanism of coupling between vibration modes of a string carrying an alternating electric current in a non-uniform magnetic field."
 
-      - title: CMMSE 2025
+      - name: CMMSE 2025
         date: July 2025
         location: Rota, Cádiz, Spain
         summary: "Presented: Dynamics of a Current-Carrying String in a Magnetic Field: Bifurcation, Time Series, and Phase Portrait Analysis of the Driven Mathieu-Duffing Oscillator."
 
-      - title: Lyapunov Seminar 2025
+      - name: Lyapunov Seminar 2025
         date: September 2025
         location: Universidad de Guadalajara, Mexico
         summary: "Presented: Oscillation of a Current-Carrying String in a Magnetic Field: Detailed Numerical Analysis of the Driven Mathieu-Duffing Oscillator."
 
-      - title: EDIESCA 2025
+      - name: EDIESCA 2025
         date: September 2025
         location: Morelia, Michoacán, Mexico
         summary: "Poster Presentation: Global View of the Dynamics of the Mathieu-Duffing Driven Oscillator through the Analysis of Bifurcations."
 
-      - title: Lyapunov Seminar 2026
+      - name: Lyapunov Seminar 2026
         date: June 2026
         location: Universidad de Guadalajara, Mexico
         summary: "Poster Presentation: Stability Analysis of a Driven Mathieu-Duffing Oscillator via Lyapunov Exponent Spectra of Autonomous Forms of the Equation."
 
-      - title: NMDSC 2026
+      - name: NMDSC 2026
         date: August 2026
         location: Universidad Tecnológica de Tijuana, Mexico
         summary: "Presented: Autonomous Reformulation and Stability Analysis of a Mathieu-Duffing Oscillator."
 
-      - title: EDIESCA 2026
+      - name: EDIESCA 2026
         date: October 2026
         location: Puebla, Mexico
         summary: "Presented: Autonomous Reformulation of a Driven Mathieu-Duffing Oscillator: Bifurcation and Lyapunov Exponent Analyses."
@@ -220,13 +205,10 @@ cv:
     Languages:
       - name: English
         summary: C1-C2 / Proficient
-
       - name: Spanish
         summary: A1-A2 / Basic
-
       - name: Urdu
         summary: Native
-
       - name: Punjabi
         summary: Native
 
@@ -244,5 +226,4 @@ cv:
         keywords: "Numerical Methods, MATLAB, Python, Scientific Computing, FFT Analysis"
 
     Projects: []
-
     References: []
