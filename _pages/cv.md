@@ -7,7 +7,7 @@ nav_order: 5
 description: Curriculum Vitae of Hasan Raza Mirza, PhD Researcher in Applied Mathematics at Universidad de Guadalajara, Mexico.
 toc:
   sidebar: left
-cv_pdf: /assets/rendercv/rendercv_output/Hasan_Raza_Mirza_CV.pdf
+cv_pdf: /assets/pdf/Hasan_Raza_Mirza_CV.pdf
 cv_format: rendercv
 ---
 
