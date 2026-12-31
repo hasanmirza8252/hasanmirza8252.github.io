@@ -8,6 +8,7 @@ description: Curriculum Vitae of Hasan Raza Mirza, PhD Researcher in Applied Mat
 toc:
   sidebar: left
 cv_pdf: /assets/rendercv/rendercv_output/Hasan_Raza_Mirza_CV.pdf
+cv_format: rendercv
 ---
 
 My curriculum vitae presents my academic background, research experience, publications, conference participation, teaching experience, and other academic activities.
