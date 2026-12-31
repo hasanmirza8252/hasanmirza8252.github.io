@@ -1,10 +1,10 @@
 cv:
   name: Hasan Raza Mirza
-  headline: PhD Candidate in Applied Mathematics
+  headline: PhD Researcher in Applied Mathematics
   email: hasan.mirza8252@alumnos.udg.mx
   location: Lagos de Moreno, Jalisco, Mexico
 
-  summary: PhD Candidate in Applied Mathematics at Universidad de Guadalajara, Mexico, specializing in nonlinear dynamics, mathematical modeling, bifurcation analysis, stability analysis, Lyapunov exponents, numerical methods, and computational analysis of nonlinear dynamical systems.
+  summary: PhD researcher in Applied Mathematics at Centro Universitario de los Lagos, Universidad de Guadalajara, Mexico, with research focused on nonlinear dynamics and mathematical modeling of nonlinear dynamical systems. Research expertise includes nonlinear oscillations, bifurcation and stability analysis, Lyapunov exponents, numerical simulation, time-series and phase-portrait analysis, and FFT-based frequency-domain analysis.
 
   social_networks:
     - network: GitHub
@@ -17,8 +17,8 @@ cv:
   sections:
 
     Education:
-      - institution: Universidad de Guadalajara
-        location: Lagos de Moreno, Jalisco, Mexico
+      - institution: Centro Universitario de los Lagos, Universidad de Guadalajara
+        location: Jalisco, Mexico
         url: https://www.udg.mx/
         area: Applied Mathematics
         studyType: PhD
@@ -27,11 +27,8 @@ cv:
         score: 96.25%
         highlights:
           - "Academic requirements completed; final doctoral defense pending."
+          - "Overall academic performance: 96.25%"
           - "Dissertation: Thermally Influenced Nonlinear Dynamics of a Current-Carrying String in a Non-Uniform Magnetic Field: Mathematical Modeling, Bifurcation, and Stability Analysis."
-          - Research on nonlinear dynamics and mathematical modeling of a current-carrying string subjected to a non-uniform magnetic field.
-          - Development and analysis of a driven Mathieu-Duffing oscillator.
-          - Bifurcation, time-series, phase-portrait, Lyapunov-exponent, stability, and FFT-based frequency-domain analysis.
-          - Investigation of autonomous and non-autonomous formulations and current-dependent thermal effects.
 
       - institution: COMSATS University Islamabad
         location: Islamabad, Pakistan
@@ -41,6 +38,7 @@ cv:
         end_date: 2020
         score: 3.13/4.00
         highlights:
+          - "CGPA: 3.13/4.00."
           - "Thesis: Non-Similar Solution of Maxwell Nanofluid Flow over Convectively Heated Exponentially Stretching Sheet."
 
       - institution: Riphah International University Islamabad
@@ -50,6 +48,8 @@ cv:
         start_date: 2016
         end_date: 2018
         score: 3.61/4.00
+        highlights:
+          - "CGPA: 3.61/4.00."
 
       - institution: University of AJK Muzaffarabad
         location: Muzaffarabad, Pakistan
@@ -58,25 +58,25 @@ cv:
         start_date: 2013
         end_date: 2015
         score: 453/900
+        highlights:
+          - "Score: 453/900."
 
     Experience:
-      - company: Universidad de Guadalajara
+      - company: Universidad de Guadalajara, Centro Universitario de los Lagos
         position: Research Project Supervisor
         location: Lagos de Moreno, Jalisco, Mexico
         start_date: May 2026
         end_date: August 2026
         highlights:
-          - Supervised a summer research project on numerical simulation and dynamical analysis of Duffing oscillators.
-          - Guided numerical investigations involving nonlinear dynamics and varying initial conditions.
+          - "Supervised a student research project on the numerical simulation and dynamical analysis of Duffing oscillators, with emphasis on nonlinear dynamics and the effects of varying initial conditions."
 
-      - company: Universidad de Guadalajara
-        position: Instructor – Numerical Methods
+      - company: Universidad de Guadalajara, Centro Universitario de los Lagos
+        position: Instructor -- Numerical Methods
         location: Lagos de Moreno, Jalisco, Mexico
         start_date: 2026
         end_date: 2026
         highlights:
-          - Instructor in the 2026-A Academic Advising Program for undergraduate students.
-          - Taught numerical methods and computational techniques.
+          - "Served as instructor for the Numerical Methods course within the 2026-A Academic Advising Program for undergraduate students."
 
       - company: Kohsar University Murree
         position: Visiting Lecturer of Mathematics
@@ -84,10 +84,10 @@ cv:
         start_date: 2022
         end_date: 2023
         highlights:
-          - Teaching Complex Analysis.
-          - Teaching Discrete Mathematics.
-          - Teaching Calculus III.
-          - Teaching Mathematics I.
+          - "Taught Complex Analysis."
+          - "Taught Discrete Mathematics."
+          - "Taught Calculus III."
+          - "Taught Mathematics I."
 
       - company: The Educators School System
         position: Lecturer of Mathematics
@@ -107,7 +107,7 @@ cv:
         start_date: 2018
         end_date: 2024
         highlights:
-          - Tutoring students in Calculus, Differential Equations, Linear Algebra, Discrete Mathematics, Fourier Analysis, and other mathematics subjects.
+          - "Tutored students in Calculus, Differential Equations, Linear Algebra, Discrete Mathematics, Fourier Analysis, and other mathematics subjects."
 
     Publications:
       - title: "Nonsimilar Forced Convection Analysis of Maxwell Nanofluid Flow over an Exponentially Stretching Sheet with Convective Boundary Conditions"
@@ -154,43 +154,51 @@ cv:
       - name: EDIESCA 2026
         date: October 2026
         location: Puebla, Mexico
-        summary: "Presented: Autonomous Reformulation of a Driven Mathieu-Duffing Oscillator: Bifurcation and Lyapunov Exponent Analyses."
+        highlights:
+          - "Presented: Autonomous Reformulation of a Driven Mathieu-Duffing Oscillator: Bifurcation and Lyapunov Exponent Analyses."
 
       - name: NMDSC 2026
         date: August 2026
         location: Universidad Tecnológica de Tijuana, Mexico
-        summary: "Presented: Autonomous Reformulation and Stability Analysis of a Mathieu-Duffing Oscillator."
+        highlights:
+          - "Presented: Autonomous Reformulation and Stability Analysis of a Mathieu-Duffing Oscillator."
 
       - name: Lyapunov Seminar 2026
         date: June 2026
         location: Universidad de Guadalajara, Mexico
-        summary: "Poster Presentation: Stability Analysis of a Driven Mathieu-Duffing Oscillator via Lyapunov Exponent Spectra of Autonomous Forms of the Equation."
+        highlights:
+          - "Poster Presentation: Stability Analysis of a Driven Mathieu-Duffing Oscillator via Lyapunov Exponent Spectra of Autonomous Forms of the Equation."
 
       - name: EDIESCA 2025
         date: September 2025
         location: Morelia, Michoacán, Mexico
-        summary: "Poster Presentation: Global View of the Dynamics of the Mathieu-Duffing Driven Oscillator through the Analysis of Bifurcations."
+        highlights:
+          - "Poster Presentation: Global View of the Dynamics of the Mathieu-Duffing Driven Oscillator through the Analysis of Bifurcations."
 
       - name: Lyapunov Seminar 2025
         date: September 2025
         location: Universidad de Guadalajara, Mexico
-        summary: "Presented: Oscillation of a Current-Carrying String in a Magnetic Field: Detailed Numerical Analysis of the Driven Mathieu-Duffing Oscillator."
+        highlights:
+          - "Presented: Oscillation of a Current-Carrying String in a Magnetic Field: Detailed Numerical Analysis of the Driven Mathieu-Duffing Oscillator."
 
       - name: CMMSE 2025
         date: July 2025
         location: Rota, Cádiz, Spain
-        summary: "Presented: Dynamics of a Current-Carrying String in a Magnetic Field: Bifurcation, Time Series, and Phase Portrait Analysis of the Driven Mathieu-Duffing Oscillator."
+        highlights:
+          - "Presented: Dynamics of a Current-Carrying String in a Magnetic Field: Bifurcation, Time Series, and Phase Portrait Analysis of the Driven Mathieu-Duffing Oscillator."
 
       - name: EDIESCA 2024
         date: September 2024
         location: Aguascalientes, Mexico
-        summary: "Poster Presentation: A nonlinear mechanism of coupling between vibration modes of a string carrying an alternating electric current in a non-uniform magnetic field."
+        highlights:
+          - "Poster Presentation: A nonlinear mechanism of coupling between vibration modes of a string carrying an alternating electric current in a non-uniform magnetic field."
 
     Awards:
       - title: CONAHCYT Doctoral Scholarship
-        date: 2024-2026
+        date: 2024--2026
         awarder: Consejo Nacional de Humanidades, Ciencias y Tecnologías
-        summary: Doctoral scholarship supporting PhD studies in Mexico.
+        highlights:
+          - "Doctoral scholarship supporting PhD studies in Mexico."
 
     Certificates:
       - name: MATLAB Onramp
@@ -213,7 +221,7 @@ cv:
       - name: Nonlinear Dynamics
         level: Advanced
         icon: fa-solid fa-wave-square
-        keywords: "Nonlinear Oscillations, Dynamical Systems, Bifurcation Analysis, Stability Analysis, Lyapunov Exponents"
+        keywords: "Dynamical Systems, Nonlinear Oscillations, Bifurcation Analysis, Stability Analysis, Lyapunov Exponents"
 
       - name: Mathematical Modeling
         level: Advanced
@@ -228,25 +236,18 @@ cv:
     Languages:
       - name: English
         summary: Advanced / Proficient
+
       - name: Spanish
         summary: B1 / Intermediate; conversational proficiency
+
       - name: Urdu
         summary: Native
+
       - name: Punjabi
         summary: Native
 
-    Interests:
-      - name: Nonlinear Dynamics
-        icon: fa-solid fa-wave-square
-        keywords: "Nonlinear Oscillations, Dynamical Systems, Bifurcation Analysis, Stability Analysis"
-
-      - name: Mathematical Modeling
-        icon: fa-solid fa-square-root-variable
-        keywords: "Nonlinear Differential Equations, Mathieu-Duffing Systems, Electromagnetic and Thermally Influenced Dynamical Systems"
-
-      - name: Computational Mathematics
-        icon: fa-solid fa-laptop-code
-        keywords: "Numerical Methods, MATLAB, Numerical Simulation, Time-Series Analysis, Phase Portraits, FFT-Based Frequency-Domain Analysis"
+    Interests: []
 
     Projects: []
+
     References: []
