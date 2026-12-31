@@ -1,5 +1,7 @@
 ---
 layout: cv
+cv_format: rendercv
+cv_pdf: /assets/pdf/Hasan_Raza_Mirza_CV.pdf
 permalink: /cv/
 title: CV
 nav: true
@@ -7,7 +9,6 @@ nav_order: 5
 description: Curriculum Vitae of Hasan Raza Mirza, PhD Researcher in Applied Mathematics at Universidad de Guadalajara, Mexico.
 toc:
   sidebar: left
-cv_pdf: /assets/pdf/Hasan_Raza_Mirza_CV.pdf
 ---
 
 My curriculum vitae presents my academic background, research experience, publications, conference participation, teaching experience, and other academic activities.
